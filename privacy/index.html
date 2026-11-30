@@ -16,13 +16,13 @@
 <body>
 <main>
 <h1>Política de Privacidade do MyBoost</h1>
-<p class="muted">Em vigor desde 29 de novembro de 2026</p>
+<p class="muted">Em vigor desde 30 de novembro de 2026</p>
 
 <p>O MyBoost é uma aplicação Android que cria treinos personalizados com ajuda de inteligência artificial. É desenvolvida por Jason Costa ("nós"), responsável pelo tratamento dos dados descritos aqui. Contacto: <a href="mailto:jasonphilipsardocosta@gmail.com">jasonphilipsardocosta@gmail.com</a>.</p>
 
 <h2>Resumo</h2>
 <ul>
-  <li>Crias uma conta com email e palavra-passe. Os teus dados ficam no teu telemóvel e numa cópia no servidor MyBoost, em Portugal, para os recuperares noutro telemóvel.</li>
+  <li>Crias uma conta com email e palavra-passe, ou entras com a tua conta Google. Os teus dados ficam no teu telemóvel e numa cópia no servidor MyBoost, em Portugal, para os recuperares noutro telemóvel.</li>
   <li>Só o treinador cujo plano escolhes vê os teus treinos e dados de saúde: faz parte do plano, e a app avisa-te antes de o escolheres. Ao cancelares o plano, deixa de os ver. Nunca vê a conversa com o treinador IA.</li>
   <li>Na Comunidade só apareces se escolheres entrar. Quem te seguir vê o teu nome, foto, nível e os treinos que terminas, nunca os teus dados de saúde.</li>
   <li>Para gerar treinos, enviamos um resumo do teu perfil (sem o teu nome) ao Google Gemini, um serviço de IA da Google.</li>
@@ -32,7 +32,8 @@
 
 <h2>Que dados guardamos</h2>
 <ul>
-  <li><strong>Conta:</strong> email, palavra-passe (guardada só como resumo criptográfico, nunca em texto), nome e a data em que aceitaste esta política.</li>
+  <li><strong>Conta:</strong> email, palavra-passe (guardada só como resumo criptográfico, nunca em texto), nome e a data em que aceitaste esta política. Se usares <strong>Continuar com Google</strong>, a Google confirma-nos quem és e recebemos só o teu nome, o email e um identificador da conta Google; nunca a palavra-passe Google nem outros dados da conta. Uma conta criada assim não tem palavra-passe MyBoost.</li>
+  <li><strong>Notificações:</strong> o identificador que o Firebase Cloud Messaging (Google) dá ao teu telemóvel para receber notificações, ligado à sessão em que entraste.</li>
   <li><strong>Perfil:</strong> nome (opcional), sexo, ano de nascimento, altura, peso, nível de experiência, objetivos, dias e duração de treino, gostos, qualidade do sono, stress, nível de atividade e notas.</li>
   <li><strong>Dados de saúde:</strong> lesões, respostas ao questionário de prontidão para atividade física e zonas de dor que indiques.</li>
   <li><strong>Treinos:</strong> treinos gerados, séries, pesos e repetições, feedback (esforço, humor, energia, comentários), conquistas e XP.</li>
@@ -68,6 +69,9 @@
 <p>Só enviamos estes dados depois de aceitares no ecrã inicial. A base legal é o teu consentimento explícito (artigos 6.º, n.º 1, alínea a) e 9.º, n.º 2, alínea a) do RGPD), que podes retirar apagando a conta. Sem este envio não é possível gerar treinos.</p>
 <p>A Google trata estes dados de acordo com os <a href="https://ai.google.dev/gemini-api/terms">Termos Adicionais da Gemini API</a> e a <a href="https://policies.google.com/privacy">Política de Privacidade da Google</a>. <strong>Durante a fase de testes</strong>, a app usa o nível gratuito da Gemini API, onde a Google pode usar os pedidos para melhorar os seus produtos, e podem ser revistos por pessoas. Por isso, evita escrever informação que te identifique nas notas e comentários e evita fotografar pessoas. As fotos não ficam guardadas na app depois de lidas.</p>
 
+<h2>Notificações (Firebase Cloud Messaging)</h2>
+<p>Para saberes logo quando o teu treinador te marca uma sessão, te manda uma mensagem ou quando alguém te segue ou reage a um treino, o servidor MyBoost envia ao teu telemóvel um aviso através do Firebase Cloud Messaging, um serviço da Google. Esse aviso diz apenas que há novidades e de que tipo (treino ou Comunidade), nunca o que aconteceu, quem foi nem nenhum dado teu: o telemóvel vai então buscar as novidades ao servidor MyBoost e mostra a notificação. Para isso a Google atribui ao telemóvel um identificador, que guardamos ligado à tua sessão e que apagamos quando terminas a sessão ou apagas a conta. Podes desligar as notificações nas definições do Android.</p>
+
 <h2>Cópia de segurança do Android</h2>
 <p>Se tiveres a cópia de segurança do Android ativa, o sistema pode guardar os dados da app (incluindo a foto de perfil) na tua conta Google, encriptados, para os restaurar se reinstalares a app. Esta cópia é gerida pela Google e podes desativá-la nas definições do Android.</p>
 
@@ -76,8 +80,8 @@
 
 <h2>Permissões</h2>
 <ul>
-  <li><strong>Internet:</strong> para comunicar com o servidor MyBoost e com o Google Gemini.</li>
-  <li><strong>Notificações, vibração e serviço em primeiro plano:</strong> para o temporizador do treino continuar com o ecrã desligado e para os lembretes.</li>
+  <li><strong>Internet:</strong> para comunicar com o servidor MyBoost e com a Google (Gemini, entrar com Google e notificações).</li>
+  <li><strong>Notificações, vibração e serviço em primeiro plano:</strong> para o temporizador do treino continuar com o ecrã desligado, para os lembretes e para os avisos do treinador e da Comunidade.</li>
   <li><strong>Arranque do dispositivo:</strong> para voltar a agendar o lembrete diário.</li>
   <li><strong>Câmara e fotos:</strong> usadas através do sistema Android só quando escolhes tirar ou selecionar uma foto.</li>
 </ul>
