@@ -16,9 +16,9 @@
 <body>
 <main>
 <h1>Política de Privacidade do MyBoost</h1>
-<p class="muted">Em vigor desde 4 de dezembro de 2026</p>
+<p class="muted">Em vigor desde 6 de dezembro de 2026</p>
 
-<p>O MyBoost é uma aplicação Android que cria treinos personalizados com ajuda de inteligência artificial. É desenvolvida por Jason Costa ("nós"), responsável pelo tratamento dos dados descritos aqui. Contacto: <a href="mailto:jasonphilipsardocosta@gmail.com">jasonphilipsardocosta@gmail.com</a>.</p>
+<p>O MyBoost é uma aplicação para Android e iPhone que cria treinos personalizados com ajuda de inteligência artificial. É desenvolvida por Jason Costa ("nós"), responsável pelo tratamento dos dados descritos aqui. Contacto: <a href="mailto:jasonphilipsardocosta@gmail.com">jasonphilipsardocosta@gmail.com</a>.</p>
 
 <h2>Resumo</h2>
 <ul>
@@ -40,6 +40,7 @@
   <li><strong>Treinos:</strong> treinos gerados, séries, pesos e repetições, feedback (esforço, humor, energia, comentários), conquistas e XP.</li>
   <li><strong>Bem-estar:</strong> as respostas ao check-in diário (sono, energia, cor da urina).</li>
   <li><strong>Health Connect (opcional):</strong> se ligares o Health Connect em Perfil → Definições e o autorizares, a app lê o sono da última noite, a frequência cardíaca em repouso, a variabilidade da frequência cardíaca (HRV), os passos do dia anterior e os treinos dos últimos 28 dias (tipo de atividade, início e duração) que o teu relógio, anel ou outra app lá escreveram. Só lê, nunca escreve. Os valores medidos (batimentos, HRV, passos) não ficam guardados: são lidos quando precisas deles, para sugerir as horas de sono no check-in (que podes mudar antes de guardar) e para ajustar o treino. De cada dia a app guarda apenas as horas de sono medidas e duas pontuações de 0 a 100 (frequência cardíaca em repouso e HRV comparadas com o teu normal), que contam na tua Recuperação e no Boost Score, e de cada treino registado pelo relógio apenas o dia, a hora de início, os minutos, o tipo de atividade e o esforço que lhe deres (nunca a frequência cardíaca, o percurso ou a localização), para contar na tua carga de treino. Estas pontuações e treinos ficam no telemóvel e na tua conta, como os check-ins, e o teu treinador vê o Boost Score, a Recuperação e a carga de treino que deles resultam, nunca os valores medidos. Ao desligares o Health Connect a app deixa de ler; as pontuações já guardadas apagam-se com a conta. Podes desligar a qualquer momento, na app ou nas definições do Health Connect. O uso destes dados segue a <a href="https://support.google.com/googleplay/android-developer/answer/9888170">política de dados do utilizador do Google Play</a>, incluindo os requisitos de Utilização Limitada.</li>
+  <li><strong>App Saúde do iPhone (opcional):</strong> no iPhone, o mesmo que o Health Connect, através da app Saúde (HealthKit) da Apple: se a ligares em Perfil → Definições e o autorizares, a app lê o sono, a frequência cardíaca em repouso, a HRV, os passos e os treinos que o teu relógio ou outra app lá guardaram, guarda deles só o que está descrito acima para o Health Connect e nunca escreve na app Saúde. Os dados da app Saúde nunca são usados para publicidade nem vendidos. Podes desligar a qualquer momento nas definições da app Saúde.</li>
   <li><strong>Conversa</strong> com o treinador IA.</li>
   <li><strong>Treinadores:</strong> o plano que escolheste e com que treinador, as sessões e planos que te marcam e os avisos trocados com eles. Se fores treinador, o teu perfil público, planos, preços, modelos e atletas.</li>
   <li><strong>Comunidade:</strong> se entrares, o nome que escolhes mostrar, quem segues, quem te segue, quem bloqueaste, as reações (💪) que dás e as fotos que publicas (com quem as pode ver e as denúncias que fazes).</li>
@@ -67,7 +68,7 @@
 <p>Para criar ou ajustar um treino, gerar sugestões ou ler fotos, a app envia à Gemini API da Google:</p>
 <ul>
   <li>um resumo do perfil, dos dados de saúde, do equipamento e dos treinos recentes (sem o teu nome);</li>
-  <li>se ligaste o Health Connect, os valores lidos nesse momento (sono, frequência cardíaca em repouso, HRV, passos e treinos) e a Recuperação que já conta com eles, para ajustar o treino;</li>
+  <li>se ligaste o Health Connect ou a app Saúde do iPhone, os valores lidos nesse momento (sono, frequência cardíaca em repouso, HRV, passos e treinos) e a Recuperação que já conta com eles, para ajustar o treino;</li>
   <li>as fotos que tiras do teu equipamento, para o identificar;</li>
   <li>a foto de um treino feito fora da app, se usares essa opção, para ler os exercícios;</li>
   <li>cada foto que queres publicar na Comunidade, sem o teu nome, para verificar que cumpre as regras antes de sair.</li>
@@ -76,13 +77,16 @@
 <p>A Google trata estes dados de acordo com os <a href="https://ai.google.dev/gemini-api/terms">Termos Adicionais da Gemini API</a> e a <a href="https://policies.google.com/privacy">Política de Privacidade da Google</a>. <strong>Durante a fase de testes</strong>, a app usa o nível gratuito da Gemini API, onde a Google pode usar os pedidos para melhorar os seus produtos, e podem ser revistos por pessoas. Por isso, evita escrever informação que te identifique nas notas e comentários e evita fotografar pessoas. As fotos não ficam guardadas na app depois de lidas.</p>
 
 <h2>Notificações (Firebase Cloud Messaging)</h2>
-<p>Para saberes logo quando o teu treinador te marca uma sessão, te manda uma mensagem ou quando alguém te segue ou reage a um treino, o servidor MyBoost envia ao teu telemóvel um aviso através do Firebase Cloud Messaging, um serviço da Google. Esse aviso diz apenas que há novidades e de que tipo (treino ou Comunidade), nunca o que aconteceu, quem foi nem nenhum dado teu: o telemóvel vai então buscar as novidades ao servidor MyBoost e mostra a notificação. Para isso a Google atribui ao telemóvel um identificador, que guardamos ligado à tua sessão e que apagamos quando terminas a sessão ou apagas a conta. Podes desligar as notificações nas definições do Android.</p>
+<p>Para saberes logo quando o teu treinador te marca uma sessão, te manda uma mensagem ou quando alguém te segue ou reage a um treino, o servidor MyBoost envia ao teu telemóvel um aviso através do Firebase Cloud Messaging, um serviço da Google. Esse aviso diz apenas que há novidades e de que tipo (treino ou Comunidade), nunca o que aconteceu, quem foi nem nenhum dado teu: o telemóvel vai então buscar as novidades ao servidor MyBoost e mostra a notificação. Para isso a Google atribui ao telemóvel um identificador, que guardamos ligado à tua sessão e que apagamos quando terminas a sessão ou apagas a conta. Podes desligar as notificações nas definições do telemóvel.</p>
 
 <h2>Relatórios de erros (Firebase Crashlytics)</h2>
-<p>Quando a app fecha por causa de um erro, envia um relatório ao Firebase Crashlytics, um serviço da Google, para o podermos corrigir. O relatório diz onde no código o erro aconteceu, o modelo do telemóvel, a versão do Android e da app, e um identificador aleatório da instalação. Não leva o teu nome, email, treinos nem dados de saúde. A Google guarda estes relatórios durante 90 dias.</p>
+<p>Quando a app fecha por causa de um erro, envia um relatório ao Firebase Crashlytics, um serviço da Google, para o podermos corrigir. O relatório diz onde no código o erro aconteceu, o modelo do telemóvel, a versão do sistema e da app, e um identificador aleatório da instalação. Não leva o teu nome, email, treinos nem dados de saúde. A Google guarda estes relatórios durante 90 dias.</p>
 
-<h2>Cópia de segurança do Android</h2>
-<p>Se tiveres a cópia de segurança do Android ativa, o sistema pode guardar os dados da app (incluindo a foto de perfil) na tua conta Google, encriptados, para os restaurar se reinstalares a app. Esta cópia é gerida pela Google e podes desativá-la nas definições do Android.</p>
+<h2>Cópias de segurança do Android e do iPhone</h2>
+<p>Se tiveres a cópia de segurança do Android ativa, o sistema pode guardar os dados da app (incluindo a foto de perfil) na tua conta Google, encriptados, para os restaurar se reinstalares a app. Esta cópia é gerida pela Google e podes desativá-la nas definições do Android. No iPhone, o mesmo acontece com a cópia de segurança do iCloud, gerida pela Apple, que podes desativar nas definições do iPhone.</p>
+
+<h2>Ditado por voz</h2>
+<p>Se tocares no microfone para dizer o que queres treinar, a app usa o reconhecimento de voz do próprio telemóvel: o da Google no Android e o da Apple no iPhone. Para passar a voz a texto, esse serviço pode enviar o áudio aos servidores da Google ou da Apple, que o tratam segundo as suas políticas de privacidade. A app recebe só o texto, que fica na caixa para o reveres antes de enviar, e não guarda o áudio.</p>
 
 <h2>Partilha</h2>
 <p>Só partilhamos dados com a Google, como descrito acima, com o treinador cujo plano escolhes e, se entrares na Comunidade, com os outros utilizadores da Comunidade e com os membros das tuas equipas (como descrito acima). Quando partilhas um cartão de treino (por exemplo no Instagram), és tu que escolhes a app de destino e o que é enviado.</p>
@@ -92,7 +96,10 @@
   <li><strong>Internet:</strong> para comunicar com o servidor MyBoost e com a Google (Gemini, entrar com Google, notificações e relatórios de erros).</li>
   <li><strong>Notificações, vibração e serviço em primeiro plano:</strong> para o temporizador do treino continuar com o ecrã desligado, para os lembretes e para os avisos do treinador e da Comunidade.</li>
   <li><strong>Arranque do dispositivo:</strong> para voltar a agendar o lembrete diário.</li>
-  <li><strong>Câmara e fotos:</strong> usadas através do sistema Android só quando escolhes tirar ou selecionar uma foto.</li>
+  <li><strong>Câmara e fotos:</strong> usadas através do sistema só quando escolhes tirar ou selecionar uma foto. No iPhone, guardar um cartão de treino nas Fotos pede autorização só para adicionar fotos, nunca para as ver.</li>
+  <li><strong>Microfone e reconhecimento de voz:</strong> só quando tocas no microfone para ditar o pedido de treino.</li>
+  <li><strong>App Saúde (iPhone) e Health Connect (Android):</strong> só leitura, e só se os ligares (ver acima).</li>
+  <li><strong>Áudio em segundo plano (iPhone):</strong> para o temporizador e os sons do treino continuarem com o ecrã bloqueado.</li>
 </ul>
 
 <h2>Durante quanto tempo guardamos os dados</h2>
